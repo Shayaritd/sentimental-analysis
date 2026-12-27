@@ -1,0 +1,41 @@
+# Web Application
+streamlit>=1.31.0
+
+# Deep Learning & Transformers
+transformers>=4.37.2
+sentencepiece
+sacremoses
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+# Language Detection
+langdetect
+
+# Indic Language Processing
+indic-nlp-library
+# ai4bharat-transliteration excluded — fairseq build fails on cloud; app auto-falls back to dict
+indic-transliteration
+
+# Data Processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+plotly
+
+# Configuration
+pyyaml
+
+# Additional dependencies for Indic NLP
+morfessor
+
+# Utilities
+tqdm
+requests
+huggingface_hub
+
+# Dataset download (benchmarking)
+datasets
